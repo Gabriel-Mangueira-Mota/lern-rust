@@ -1,6 +1,6 @@
 # Learning
 
-Um repositório para organizar meus estudos de ciência da computação: exercícios, experimentos e anotações, principalmente em Rust. Cada pasta é um estudo independente.
+Um repositório para organizar meus estudos da engenharia da computação: exercícios, experimentos e anotações, principalmente em Rust. Cada pasta é um estudo independente.
 
 > Read in English: [README.md](README.md).
 
