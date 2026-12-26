@@ -1,6 +1,6 @@
 # Learning
 
-A repository for organizing my computer science studies: exercises, experiments and notes, mostly in Rust. Each folder is an independent study.
+A repository for organizing my computer engineering studies: exercises, experiments and notes, mostly in Rust. Each folder is an independent study.
 
 > Leia em português em [LEIAME.md](LEIAME.md).
 
